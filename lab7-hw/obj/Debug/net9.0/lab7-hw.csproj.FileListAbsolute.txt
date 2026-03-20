@@ -1,0 +1,14 @@
+C:\Users\h123\source\repos\lab7-hw\lab7-hw\bin\Debug\net9.0\lab7-hw.exe
+C:\Users\h123\source\repos\lab7-hw\lab7-hw\bin\Debug\net9.0\lab7-hw.deps.json
+C:\Users\h123\source\repos\lab7-hw\lab7-hw\bin\Debug\net9.0\lab7-hw.runtimeconfig.json
+C:\Users\h123\source\repos\lab7-hw\lab7-hw\bin\Debug\net9.0\lab7-hw.dll
+C:\Users\h123\source\repos\lab7-hw\lab7-hw\bin\Debug\net9.0\lab7-hw.pdb
+C:\Users\h123\source\repos\lab7-hw\lab7-hw\obj\Debug\net9.0\lab7-hw.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\h123\source\repos\lab7-hw\lab7-hw\obj\Debug\net9.0\lab7-hw.AssemblyInfoInputs.cache
+C:\Users\h123\source\repos\lab7-hw\lab7-hw\obj\Debug\net9.0\lab7-hw.AssemblyInfo.cs
+C:\Users\h123\source\repos\lab7-hw\lab7-hw\obj\Debug\net9.0\lab7-hw.csproj.CoreCompileInputs.cache
+C:\Users\h123\source\repos\lab7-hw\lab7-hw\obj\Debug\net9.0\lab7-hw.dll
+C:\Users\h123\source\repos\lab7-hw\lab7-hw\obj\Debug\net9.0\refint\lab7-hw.dll
+C:\Users\h123\source\repos\lab7-hw\lab7-hw\obj\Debug\net9.0\lab7-hw.pdb
+C:\Users\h123\source\repos\lab7-hw\lab7-hw\obj\Debug\net9.0\lab7-hw.genruntimeconfig.cache
+C:\Users\h123\source\repos\lab7-hw\lab7-hw\obj\Debug\net9.0\ref\lab7-hw.dll
